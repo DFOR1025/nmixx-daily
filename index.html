@@ -55,8 +55,9 @@ select,input{font:inherit;color:inherit;background:rgba(255,255,255,.8);border:1
 footer{margin-top:36px;padding:16px 18px 8px;border:1px solid rgba(255,255,255,.6);border-radius:16px;background:rgba(255,255,255,.82);font-size:13px}
 output{display:block;margin:5px 0 12px}
 button{margin:12px 0;padding:10px 18px;border:0;border-radius:999px;background:linear-gradient(180deg,#2c275c,#453484);color:#f6f3ff;letter-spacing:.06em;font:inherit;cursor:pointer;box-shadow:0 8px 18px rgba(40,24,80,.16)}
-#whoami,.watch,#accountPanel button{margin:0;box-shadow:none}
-#whoami{margin-left:auto;padding:6px 12px;background:transparent;color:#3c2a68;border:1px solid rgba(90,60,150,.28);font-size:13px;letter-spacing:.04em}
+#accountBar{margin-left:auto;display:flex;gap:8px;align-items:center}
+#accountBar button,.watch,#accountPanel button{margin:0;box-shadow:none}
+#accountBar button{padding:6px 12px;background:transparent;color:#3c2a68;border:1px solid rgba(90,60,150,.28);font-size:13px;letter-spacing:.04em}
 .item .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .item .top small{flex:1;min-width:0}
 .watch{flex:none;padding:2px 9px;background:transparent;color:#6a5a90;border:1px solid rgba(120,90,180,.35);font-size:12px;letter-spacing:.04em}
@@ -83,8 +84,8 @@ a:focus-visible{outline:3px solid #c4b0f0}
 }
 </style><main>
 <header><p class="mark">NMIXX</p><b>MIXX POP　/　2026-12-18</b><h1>追星日报</h1><p>北京时间 12:05 截止　·　今日 0 条　·　近 24 小时 3 条</p><ol class="mix"><li class="lily">LILY</li><li class="haewon">HAEWON</li><li class="sullyoon">SULLYOON</li><li class="bae">BAE</li><li class="jiwoo">JIWOO</li><li class="kyujin">KYUJIN</li></ol></header>
-<nav><a href="#stages">四大打歌节目 ↓</a><a href="#jyp">JYP 官方 MV ↓</a><a href="#library" onclick="document.getElementById('library').open=true">全部物料 · 3623 ↓</a><button type="button" id="whoami">登录</button></nav>
-<div id="accountPanel" hidden><p id="accHint">登录后可以按看过、没看过筛选。每个账号各自一份记录。</p><input id="accName" maxlength="16" placeholder="账号名" autocomplete="username" aria-label="账号名"><input id="accPass" type="password" maxlength="64" placeholder="密码" autocomplete="current-password" aria-label="密码" hidden><button type="button" id="accEnter">进入</button> <button type="button" id="accNew" hidden>注册</button> <button type="button" id="accOut" hidden>退出</button></div>
+<nav><a href="#stages">四大打歌节目 ↓</a><a href="#jyp">JYP 官方 MV ↓</a><a href="#library" onclick="document.getElementById('library').open=true">全部物料 · 3623 ↓</a><span id="accountBar"><button type="button" id="whoami">登录</button><button type="button" id="navReg">注册</button><button type="button" id="navOut" hidden>退出</button></span></nav>
+<div id="accountPanel" hidden><p id="accHint">登录后可以按看过、没看过筛选。每个账号各自一份记录。</p><input id="accName" maxlength="16" placeholder="账号名" autocomplete="username" aria-label="账号名"><input id="accPass" type="password" maxlength="64" placeholder="密码" autocomplete="current-password" aria-label="密码" hidden><button type="button" id="accEnter">登录</button> <button type="button" id="accNew">注册</button> <button type="button" id="accOut" hidden>退出</button></div>
 <div id="refreshBar" hidden><button type="button" id="refresh">联网更新</button> <input id="apiKey" type="password" hidden autocomplete="off" spellcheck="false" aria-label="YouTube API Key" placeholder="YouTube API Key"> <span id="refreshStatus"></span></div>
 <h2>过去 24 小时</h2><section class="lead"><div class="item" data-source="NMIXX" data-who="" data-kind="现场演唱" data-url="https://www.youtube.com/watch?v=MSntW5Nmq4w"><small>2026-12-17 17:00　NMIXX　现场演唱　</small><a class="name" href="https://www.youtube.com/watch?v=MSntW5Nmq4w" target="_blank" rel="noopener noreferrer" title="NMIXX(엔믹스) ‘Heavy Serenade’ Live Clip @NMIXX 1ST WORLD TOUR ‘EPISODE 1: ZERO FRONTIER’ FINALE"><span class="zh">《Heavy Serenade》现场片段 · 世界巡演终场 <span class="go">↗</span></span><span class="orig">NMIXX(엔믹스) ‘Heavy Serenade’ Live Clip @NMIXX 1ST WORLD TOUR ‘EPISODE 1: ZERO FRONTIER’ FINALE</span></a></div><div class="item" data-source="NMIXX" data-who="BAE" data-kind="官方动态" data-url="https://www.youtube.com/watch?v=J7tY6xDiXTc"><small>2026-12-17 21:00　NMIXX　官方动态　BAE</small><a class="name" href="https://www.youtube.com/watch?v=J7tY6xDiXTc" target="_blank" rel="noopener noreferrer" title="이미 넌 불어본 멜로디 🎼 #NMIXX #BAE #HeavySerenade #NMIXX_HeavySerenade"><span class="zh">你早已吹过的旋律 <span class="go">↗</span></span><span class="orig">이미 넌 불어본 멜로디 🎼 #NMIXX #BAE #HeavySerenade #NMIXX_HeavySerenade</span></a></div><div class="item" data-source="NMIXX" data-who="HAEWON" data-kind="官方动态" data-url="https://www.youtube.com/watch?v=ymMur1BOuog"><small>2026-12-17 19:00　NMIXX　官方动态　HAEWON</small><a class="name" href="https://www.youtube.com/watch?v=ymMur1BOuog" target="_blank" rel="noopener noreferrer" title="➷❤︎🐻‍❄️ #NMIXX #엔믹스 #해원 #HAEWON"><span class="zh">➷❤︎🐻‍❄️ #NMIXX #엔믹스 #해원 #HAEWON <span class="go">↗</span></span></a></div></section>
 <h2 id="stages">四大打歌节目　/　历史补档</h2><p>选一首歌，对比不同节目的舞台和直拍。日期取自节目标题，机位链接直达 YouTube。未归组的视频可在全部物料中查找。</p>
@@ -223,11 +224,13 @@ let serverMode=false, account='', seen=new Set();
 function localBook(){ try{return JSON.parse(localStorage.getItem('nmixx-accounts')||'{}')}catch(e){return {}} }
 function saveLocal(book){ localStorage.setItem('nmixx-accounts', JSON.stringify(book)); }
 function paintAccount(){
- byId('whoami').textContent=account||'登录';
- byId('accOut').hidden=!account;
+ const signed=!!account;
+ byId('whoami').hidden=signed;
+ byId('navReg').hidden=signed;
+ byId('navOut').hidden=!signed;
+ byId('navOut').textContent=signed?account+' · 退出':'退出';
+ byId('accOut').hidden=!signed;
  byId('accPass').hidden=!serverMode;
- byId('accNew').hidden=!serverMode;
- byId('accEnter').textContent=serverMode?'登录':'进入';
  byId('accHint').textContent=serverMode?'登录后可以按看过、没看过筛选。每个账号各自一份记录。':'账号和观看记录只留在这台浏览器里，换一台设备需要重新记。';
 }
 function openAccount(){ byId('accountPanel').hidden=false; paintAccount(); byId('accName').focus(); }
@@ -290,7 +293,9 @@ async function bootAccount(){
  paintAccount();
  paintMarks(document);
 }
-byId('whoami').onclick=()=>{ const panel=byId('accountPanel'); if(panel.hidden) openAccount(); else panel.hidden=true; };
+byId('whoami').onclick=()=>openAccount();
+byId('navReg').onclick=()=>openAccount();
+byId('navOut').onclick=()=>byId('accOut').onclick();
 byId('accEnter').onclick=()=>submitAccount(false);
 byId('accNew').onclick=()=>submitAccount(true);
 byId('accOut').onclick=async()=>{
@@ -305,6 +310,8 @@ async function submitAccount(create){
  if(!serverMode){
   if(!/^[\p{Script=Han}A-Za-z0-9_]{1,16}$/u.test(name)){ byId('accHint').textContent='账号用 1 到 16 位中文、字母或数字。'; return; }
   const book=localBook();
+  if(create && book[name]){ byId('accHint').textContent='这个账号已经有了，请直接登录。'; return; }
+  if(!create && !book[name]){ byId('accHint').textContent='这个账号还没有，请先注册。'; return; }
   if(!book[name]) book[name]=[];
   saveLocal(book);
   localStorage.setItem('nmixx-account', name);
